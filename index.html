@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinGuard — Защита от инфляции и инвестиции</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <h1 class="logo">FinGuard.</h1>
+            <nav class="nav">
+                <a href="#inflation" class="nav-link">Инфляция</a>
+                <a href="#instruments" class="nav-link">Инструменты</a>
+                <a href="#contacts" class="nav-link">Контакты</a>
+            </nav>
+            <div class="menu-icon"><span></span></div>
+        </div>
+    </header>
+    
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Финансовая грамотность</span>
+                    <h2>Как защитить капитал от инфляции и заставить деньги работать</h2>
+                    <p>Инфляция ежегодно снижает покупательную способность сбережений. Грамотные инвестиции позволяют не только сохранить капитал, но и приумножить его на длинной дистанции.</p>
+                    <button class="button" type="button">Начать инвестировать</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instruments / Evaluation Section -->
+        <section id="instruments" class="services-section container">
+            <div class="section-title">
+                <h3>Инструменты защиты и приумножения капитала</h3>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h4>ОБЛИГАЦИИ (ОФЗ И КОРПОРАТИВНЫЕ)</h4>
+                    <p>Надёжный долговой инструмент с фиксированной доходностью, позволяющий обгонять официальную инфляцию при минимальных рисках.</p>
+                    <a href="#" class="read-more">Подробнее</a>
+                </div>
+                <div class="service-card">
+                    <h4>АКЦИИ И ДИВИДЕНДЫ</h4>
+                    <p>Доля в реальном бизнесе. Компании повышают цены вслед за инфляцией, поэтому в долгосрочной перспективе акции защищают капитал лучше всего.</p>
+                    <a href="#" class="read-more">Подробнее</a>
+                </div>
+                <div class="service-card">
+                    <h4>БИРЖЕВЫЕ ФОНДЫ (БПИФ / ETF)</h4>
+                    <p>Готовый диверсифицированный портфель из десятков активов в одной бумаге. Снижает риски для начинающих инвесторов.</p>
+                    <a href="#" class="read-more">Подробнее</a>
+                </div>
+                <div class="service-card">
+                    <h4>ЗАЩИТНЫЕ АКТИВЫ (ЗОЛОТО)</h4>
+                    <p>Классический инструмент страхования портфеля от девальвации валюты и рыночной нестабильности.</p>
+                    <a href="#" class="read-more">Подробнее</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Banner -->
+        <section id="inflation" class="cta-section container">
+            <div class="cta-box">
+                <h2>Не позволяйте инфляции обесценивать ваши накопления.</h2>
+                <a href="#contacts" class="cta-link">СОСТАВИТЬ ПОРТФЕЛЬ</a>
+            </div>
+        </section>
+
+        <!-- Интерактивная практика: изменение свойств DOM -->
+        <section class="dom-lab container" id="dom-practice">
+            <div class="section-title">
+                <h3>Интерактивная практика: изменение DOM</h3>
+                <p class="dom-intro">Пять примеров того, как JavaScript изменяет содержимое, атрибуты, оформление, положение и состояние элементов.</p>
+            </div>
+
+            <div class="dom-lab-grid">
+                <article class="dom-demo">
+                    <h4>1. Изменение текста и значения поля</h4>
+                    <p id="demo-heading">Ваш финансовый план начинается здесь.</p>
+                    <label class="dom-label" for="name-input">Ваше имя</label>
+                    <input class="dom-input" id="name-input" type="text" value="Инвестор">
+                    <button class="dom-button" id="change-text-btn" type="button">Изменить текст</button>
+                </article>
+
+                <article class="dom-demo">
+                    <h4>2. Лайк / дизлайк одним изображением</h4>
+                    <p>Нажмите на изображение, чтобы изменить реакцию.</p>
+                    <button class="reaction-button" id="reaction-btn" type="button" aria-label="Поставить лайк" aria-pressed="false">
+                        <img id="reaction-image" class="reaction-image" alt="Лайк" title="Поставить лайк"
+                             src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23e34b5f' d='M32 57S5 41 5 21C5 7 23 2 32 17 41 2 59 7 59 21 59 41 32 57 32 57Z'/%3E%3C/svg%3E">
+                    </button>
+                    <p id="reaction-status" class="demo-status" aria-live="polite">Пока без оценки</p>
+                </article>
+
+                <article class="dom-demo">
+                    <h4>3. Переключение цветовой схемы</h4>
+                    <p>Измените оформление всей страницы.</p>
+                    <button class="dom-button" id="theme-btn" type="button">Включить тёмную тему</button>
+                </article>
+
+                <article class="dom-demo">
+                    <h4>4. Изменение положения элемента</h4>
+                    <p>Квадрат плавно перемещается при нажатии.</p>
+                    <div class="move-area">
+                        <div class="move-square" id="move-square" aria-label="Перемещаемый квадрат"></div>
+                    </div>
+                    <button class="dom-button" id="move-btn" type="button">Переместить квадрат</button>
+                </article>
+
+                <article class="dom-demo">
+                    <h4>5. Управление состоянием элемента</h4>
+                    <label class="dom-check">
+                        <input type="checkbox" id="toggle-message" checked>
+                        Показывать сообщение
+                    </label>
+                    <p id="state-message" class="state-message">Ваши данные отображаются. Управление выполнено через свойство hidden.</p>
+                    <button class="dom-button" id="state-action-btn" type="button">Активная кнопка</button>
+                    <label class="dom-check">
+                        <input type="checkbox" id="disable-action">
+                        Заблокировать кнопку
+                    </label>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contacts" class="footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <span class="footer-label">Горячая линия</span>
+                    <p>+7 (800) 555-35-35</p>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-label">Офис</span>
+                    <p>Москва, Пресненская наб., 12</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-links-group">
+                    <div class="footer-menu">
+                        <h5>АКТИВЫ</h5>
+                        <a href="#">Облигации</a>
+                        <a href="#">Акции</a>
+                        <a href="#">Фонды</a>
+                        <a href="#">Драгметаллы</a>
+                    </div>
+                    <div class="footer-menu">
+                        <h5>ОБУЧЕНИЕ</h5>
+                        <a href="#">С чего начать</a>
+                        <a href="#">Что такое инфляция</a>
+                        <a href="#">Сложный процент</a>
+                        <a href="#">Риск-профиль</a>
+                    </div>
+                    <div class="footer-menu">
+                        <h5>О ПРОЕКТЕ</h5>
+                        <a href="#">Аналитика</a>
+                        <a href="#">Блог</a>
+                        <a href="#">Контакты</a>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <h5>КОНСУЛЬТАЦИЯ</h5>
+                    <p>Остались вопросы по формированию портфеля? Напишите нам:</p>
+                    <a href="mailto:invest@finguard.ru" class="footer-email">invest@finguard.ru</a>
+                </div>
+            </div>
+            <div class="footer-copy">
+              <p>&copy; 2026 FinGuard. Индивидуальный учебный проект по CSS-переменным.</p>
+            </div>
+        </div>
+    </footer>
+    <div id="click-counter" class="click-counter" aria-live="polite">
+        Количество кликов: <span id="click-count">0</span>
+    </div>
+</body>
+</html>
